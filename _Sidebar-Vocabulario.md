@@ -9,8 +9,9 @@
 
 ***
 ## Implementación
-* Modelo Conceptual
-* Ontología (OWL)
+* [Modelo Conceptual](https://github.com/CiudadesAbiertas/vocab-demografia-padron-municipal/wiki/Modelo-Conceptual)
+* [Ontología (OWL)](https://github.com/CiudadesAbiertas/vocab-demografia-padron-municipal/wiki/Ontologia)
+
 
 ***
 ## Mantenimiento
@@ -18,3 +19,4 @@
 
 ***
 ## Glosario
+* [Glosario de Términos](https://github.com/CiudadesAbiertas/vocab-demografia-padron-municipal/tree/master/glossary)
