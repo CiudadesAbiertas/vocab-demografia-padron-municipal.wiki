@@ -5,7 +5,7 @@
 * [Historias de Usuario](https://github.com/CiudadesAbiertas/vocab-demografia-padron-municipal/wiki/Historias-de-Usuario)
 
 #### Requisitos
-* Preguntas de Competencia
+* [Preguntas de Competencia](https://github.com/CiudadesAbiertas/vocab-demografia-padron-municipal/tree/master/requirements)
 
 ***
 ## Implementación
